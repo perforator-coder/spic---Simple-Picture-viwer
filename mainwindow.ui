@@ -63,6 +63,8 @@
     <addaction name="action_2"/>
     <addaction name="separator"/>
     <addaction name="menu_4"/>
+    <addaction name="separator"/>
+    <addaction name="action_9"/>
    </widget>
    <widget class="QMenu" name="menu_3">
     <property name="title">
@@ -148,6 +150,20 @@
    </property>
    <property name="text">
     <string>На весь экран</string>
+   </property>
+  </action>
+  <action name="action_9">
+   <property name="icon">
+    <iconset resource="rec.qrc">
+     <normaloff>:/icons/reset.webp</normaloff>:/icons/reset.webp</iconset>
+   </property>
+   <property name="text">
+    <string>Сбросить настройки</string>
+   </property>
+  </action>
+  <action name="action_10">
+   <property name="text">
+    <string>Поверх окон</string>
    </property>
   </action>
  </widget>

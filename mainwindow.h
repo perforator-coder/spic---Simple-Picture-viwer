@@ -20,11 +20,12 @@ class MainWindow : public QMainWindow
 public:
     explicit MainWindow(QString patch,QString file_start_open,QWidget *parent = nullptr);
     ~MainWindow() override;
-    QVector<QString> shortcats  = {"Ctrl+z","Ctrl+x","Ctrl+c","Ctrl+q","Ctrl+e","Ctrl+i","F11","Ctrl+s"};
+    QVector<QString> shortcats  = {"Ctrl+z","Ctrl+x","Ctrl+c","Ctrl+q","Ctrl+e","Ctrl+i","F11","Ctrl+s","Ctrl+l"};
     bool menubar_hide = false;
     bool Strach_picture = false;
     bool Strach_witch_extending = false;
     bool open_file = false;
+    bool set_on_top = false;
     QFileInfo curret_file_open;
 private slots:
     void Shortcat();
@@ -50,6 +51,10 @@ private slots:
 
     void on_action_2_triggered();
     void load_file(bool patch_is_here);
+
+    void on_action_9_triggered();
+
+
 
 protected:
     void resizeEvent(QResizeEvent *event) override;
@@ -80,5 +85,6 @@ private:
     QShortcut *shortcat_info_pic;
     QShortcut *shortcat_fillscrin;
     QShortcut *shortcat_settings;
+
 };
 #endif // MAINWINDOW_H

@@ -53,10 +53,7 @@ MainWindow::MainWindow(QString patch,QString file_start_open,QWidget *parent)
         curret_file_open = QFileInfo(file_start_open);
         load_file(true);
     }
-    else
-    {
 
-    }
 }
 
 MainWindow::~MainWindow()
@@ -335,6 +332,8 @@ void MainWindow::Shortcat()
     connect(shortcat_settings,&QShortcut::activated,this,[this](){
         on_action_2_triggered();
     });
+
+
 }
 void MainWindow::shortcat_reset()
 {
@@ -348,6 +347,7 @@ void MainWindow::shortcat_reset()
     shortcat_info_pic->setKey(shortcats[5]);
     shortcat_fillscrin->setKey(shortcats[6]);
     shortcat_settings->setKey(shortcats[7]);
+
     update();
 }
 void MainWindow::load_file(bool patch_is_here )
@@ -537,4 +537,16 @@ void MainWindow::on_action_2_triggered()
     shortcats = *(seting_form->get_shorcats());
     shortcat_reset();
 }
+
+
+void MainWindow::on_action_9_triggered()
+{
+    if(QFile::exists(save_dir+"/Spic.json"))
+    {
+        QFile::remove(save_dir+"/Spic.json");
+    }
+}
+
+
+
 

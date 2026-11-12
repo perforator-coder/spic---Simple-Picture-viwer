@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="517.44922"
+   height="517.44531"
+   viewBox="0 0 136.90844 136.90741"
+   version="1.1"
+   id="svg1"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <pattern
+       xlink:href="#TableCloth"
+       preserveAspectRatio="xMidYMid"
+       id="pattern2"
+       patternTransform="matrix(-6.9282032,-4,4,-6.9282032,0,0)"
+       x="0"
+       y="0" />
+    <pattern
+       patternUnits="userSpaceOnUse"
+       preserveAspectRatio="xMidYMid"
+       width="50"
+       height="50"
+       id="TableCloth"
+       style="fill:none">
+      <g
+   id="g152475">
+        <rect
+   style="fill:none;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none"
+   id="rect152346"
+   width="50"
+   height="50"
+   x="0"
+   y="0" />
+
+        <path
+   id="path152348"
+   style="fill:#afecda;fill-opacity:1;stroke:none;stroke-width:0.999995;stroke-dasharray:none"
+   d="m 0.5,25.5 v 22 l 2,2 h 22 v -19 l -5,-5 z" />
+
+        <path
+   id="path152350"
+   style="fill:#a8cbfe;fill-opacity:1;stroke:none;stroke-width:0.999995;stroke-dasharray:none"
+   d="m 30.5,25.5 -5,5 v 19 h 22 l 2,-2 v -22 z" />
+
+        <path
+   id="path152352"
+   style="fill:#cbbbe9;fill-opacity:1;stroke:none;stroke-width:0.999995;stroke-dasharray:none"
+   d="m 25.5,0.5 v 19 l 5,5 h 19 v -22 l -2,-2 z" />
+
+        <path
+   id="path152354"
+   style="fill:#f0b6d3;fill-opacity:1;stroke:none;stroke-width:0.999995;stroke-dasharray:none"
+   d="m 2.5,0.5 -2,2 v 22 h 19 l 5,-5 v -19 z" />
+
+        <path
+   id="path152356"
+   style="fill:#ffe9a6;stroke-width:1"
+   d="m 17.5,37.5 c 0,2.761423 -2.238577,5 -5,5 -2.7614235,0 -5,-2.238577 -5,-5 0,-2.761424 2.2385765,-5 5,-5 2.761423,0 5,2.238576 5,5 z m 2.5,0 C 20,33.345004 16.654996,30 12.5,30 h -12 v 15 h 12 c 4.154996,0 7.5,-3.345004 7.5,-7.5 z" />
+
+        <path
+   id="path152358"
+   style="fill:#ea95bf;stroke-width:1"
+   d="m 42.5,37.5 c 0,2.761423 -2.238577,5 -5,5 -2.761424,0 -5,-2.238577 -5,-5 0,-2.761424 2.238576,-5 5,-5 2.761423,0 5,2.238576 5,5 z M 37.5,30 C 33.345004,30 30,33.345004 30,37.5 v 12 h 15 v -12 C 45,33.345004 41.654996,30 37.5,30 Z" />
+
+        <path
+   id="path152360"
+   style="fill:#81b4fe;stroke-width:1"
+   d="m 12.5,7.5 c 2.77,0 5,2.23 5,5 0,2.77 -2.23,5 -5,5 -2.77,0 -5,-2.23 -5,-5 0,-2.77 2.23,-5 5,-5 z m 0,12.5 C 16.654996,20 20,16.654996 20,12.5 V 0.5 H 5 v 12 c 0,4.154996 3.345004,7.5 7.5,7.5 z" />
+
+        <path
+   id="path152362"
+   style="fill:#8be3c9;stroke-width:1"
+   d="m 42.5,12.5 c 0,2.761423 -2.238577,5 -5,5 -2.761424,0 -5,-2.238577 -5,-5 0,-2.7614235 2.238576,-5 5,-5 2.761423,0 5,2.2385765 5,5 z m -12.5,0 c 0,4.154996 3.345004,7.5 7.5,7.5 h 12 V 5 h -12 C 33.345004,5 30,8.345004 30,12.5 Z" />
+
+        <path
+   style="fill:#81b4fe;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none"
+   d="m 25.5,30.5 h 5 v -5 z"
+   id="path152364" />
+
+        <path
+   style="fill:#67dab8;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none"
+   d="m 24.5,30.5 h -5 v -5 z"
+   id="path152366" />
+
+        <path
+   style="fill:#ea95bf;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none"
+   d="m 24.5,19.5 h -5 v 5 z"
+   id="path152368" />
+
+        <path
+   style="fill:#b49ddf;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none"
+   d="m 25.5,19.5 h 5 v 5 z"
+   id="path152370" />
+
+        <path
+   style="fill:#81b4fe;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none"
+   d="m 49.5,47.5 h -2 v 2 z"
+   id="path153287" />
+
+        <path
+   style="fill:#67dab8;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none"
+   d="m 0.5,47.5 h 2 v 2 z"
+   id="path154015" />
+
+        <path
+   style="fill:#ea95bf;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none"
+   d="m 0.5,2.5 h 2 v -2 z"
+   id="path154155" />
+
+        <path
+   style="fill:#b49ddf;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none"
+   d="m 49.5,2.5 h -2 v -2 z"
+   id="path154226" />
+
+      </g>
+
+    </pattern>
+  </defs>
+  <g
+     id="layer1"
+     transform="translate(0.72088622,0.72036943)">
+    <path
+       d="M 67.733333,-0.72036947 A 68.454002,68.453529 0 0 0 -0.72088623,67.733333 68.454002,68.453529 0 0 0 67.733333,136.18704 68.454002,68.453529 0 0 0 136.18755,67.733333 68.454002,68.453529 0 0 0 67.733333,-0.72036947 Z"
+       style="fill:url(#pattern2);stroke-width:2.77326;stroke-linecap:square;stroke-linejoin:bevel;paint-order:stroke fill markers"
+       id="path5" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.82763;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;paint-order:stroke fill markers"
+       id="path2"
+       d="m 68.085503,67.349442 c 2.048219,-1.97441 3.671984,1.786854 3.281599,3.404274 -1.05792,4.38311 -6.708084,4.987171 -10.090149,3.158924 -6.049721,-3.270306 -6.614752,-11.484699 -3.036248,-16.776023 5.2516,-7.76523 16.326619,-8.291973 23.461897,-2.913572 9.510202,7.168563 9.990428,21.191787 2.790896,30.14777 C 75.433622,95.641006 58.425447,96.0707 47.659854,87.039036 34.621279,76.100481 34.24414,56.088467 45.114309,43.519518 57.924427,28.707448 80.951295,28.383973 95.3197,41.096649 111.90859,55.773936 112.17775,81.822654 97.619895,97.987914 81.078337,116.35591 52.003042,116.57033 34.042755,100.16543 13.894028,81.761618 13.734616,49.6564 31.987912,29.90242 52.252531,7.9717576 87.390129,7.867542 108.9368,27.970252"
+       transform="matrix(0.98637356,0,0,0.98637356,4.5462211,5.9387372)" />
+    <rect
+       style="fill:#000000;stroke-width:3;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;paint-order:stroke fill markers"
+       id="rect2"
+       width="9.2007437"
+       height="2.5762081"
+       x="-9.8478861"
+       y="116.59737"
+       transform="rotate(-77.518)" />
+    <rect
+       style="fill:#000000;stroke-width:3;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;paint-order:stroke fill markers"
+       id="rect2-3"
+       width="9.2007437"
+       height="2.5762081"
+       x="101.28101"
+       y="43.158012"
+       transform="rotate(-5.2423559)" />
+  </g>
+</svg>

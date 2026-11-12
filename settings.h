@@ -36,10 +36,17 @@ private slots:
 
     void on_keySequenceEdit_settings_editingFinished();
 
+        void on_pushButton_clicked();
+
+    void on_pushButton_2_clicked();
+        void Set_keys();
+
+
 private:
     Ui::settings *ui;
     QVector<QString> *shortcat_list = new QVector<QString>;
     bool read_keys_now = false;
+    QVector<QString> *shortcats_def  = new QVector<QString> {"Ctrl+z","Ctrl+x","Ctrl+c","Ctrl+q","Ctrl+e","Ctrl+i","F11","Ctrl+s"};
 };
 
 #endif // SETTINGS_H
